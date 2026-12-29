@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+/config.json
+/guardian.json
+/windows/config.json
+/windows/disabled
+/windows/last-reboot
+*.tar
+*.zip
+.DS_Store
+Thumbs.db

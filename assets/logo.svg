@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Linux-to-Windows Dual Boot Guardian</title>
+  <desc id="desc">A deep navy shield enclosing two interlocking teal and blue arrows, with a bright verification diamond.</desc>
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A3053"/>
+      <stop offset="1" stop-color="#0A1528"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64F2CC"/>
+      <stop offset="1" stop-color="#10BFAF"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4E8EFF"/>
+      <stop offset="1" stop-color="#9FC9FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 28 438 94v142c0 104-64 181-182 248C138 417 74 340 74 236V94Z" fill="#081121" opacity=".20" transform="translate(0 8)"/>
+  <path d="M256 28 438 94v142c0 104-64 181-182 248C138 417 74 340 74 236V94Z" fill="url(#shield)" stroke="#304C71" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M256 51 416 110v126c0 90-52 159-160 223C148 395 96 326 96 236V110Z" fill="none" stroke="#6D8AAD" stroke-opacity=".32" stroke-width="2"/>
+  <path d="M146 235c0-59 47-105 105-105h58" fill="none" stroke="url(#teal)" stroke-width="32" stroke-linecap="round"/>
+  <path d="M287 95 330 130 287 165" fill="none" stroke="#64F2CC" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M366 260c0 59-47 105-105 105h-58" fill="none" stroke="url(#blue)" stroke-width="32" stroke-linecap="round"/>
+  <path d="M225 330 182 365 225 400" fill="none" stroke="#9FC9FF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m256 184 64 64-64 64-64-64Z" fill="#0D1D35" stroke="#DBEEFF" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m227 248 21 21 38-42" fill="none" stroke="#F2F9FF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

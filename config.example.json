@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "linux": [
+    {
+      "partition_guid": "11111111-2222-3333-4444-555555555555",
+      "loader_path": "\\EFI\\ExampleLinux\\grubx64.efi",
+      "number_hint": "0002"
+    },
+    {
+      "partition_guid": "11111111-2222-3333-4444-555555555555",
+      "loader_path": "\\EFI\\BOOT\\BOOTX64.EFI",
+      "number_hint": "0001"
+    }
+  ],
+  "windows": {
+    "partition_guid": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+    "loader_path": "\\EFI\\Microsoft\\Boot\\bootmgfw.efi",
+    "number_hint": "0000"
+  }
+}

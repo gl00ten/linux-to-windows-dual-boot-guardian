@@ -1,0 +1,12 @@
+[Unit]
+Description=Linux-to-Windows Dual Boot Guardian
+After=local-fs.target
+ConditionPathIsDirectory=/sys/firmware/efi/efivars
+ConditionPathExists=!/etc/dual-boot-guardian/disabled
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/dual-boot-guardian/guardian.py check --config /etc/dual-boot-guardian/config.json --apply
+
+[Install]
+WantedBy=multi-user.target
